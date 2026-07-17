@@ -19,7 +19,6 @@ function App() {
       <Participants />
       <Video />
       <Gallery />
-      <Contact />
       <Footer />
     </div>
   )

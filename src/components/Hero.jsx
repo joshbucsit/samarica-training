@@ -3,7 +3,7 @@ function Hero() {
     <section className="relative min-h-[90vh] flex items-center pt-24 overflow-hidden">
       <div className="absolute inset-0 z-0">
         <div className="absolute inset-0 bg-gradient-to-r from-surface via-surface/40 to-transparent z-10"></div>
-        <img className="w-full h-full object-cover" data-alt="A high-altitude, wide-angle cinematic shot of swirling white and light blue cumulus cloud formations against a deep azure sky." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRRf9e4sGNZEhHGMHS0DFOxK-Cks8OfL0Us252y47YvUAjnX7kUsHGmEmiYDLGEkRzYYj5ChecODQlyIUhQlZWEbWBJ9LbCYe9UA738utZ1_dwF97OblNSUjN1o8omEXtliySSaVZvXWbqztFcGuzvRE7DCXhTVSWzS-RUb4qOTTn_j05WShyIcXJUkKEC56Wiklc1YEVvYukaSqZhiNuPPSR6vEHZqcLqbyB-jptRdHPbbhtSnZjc" />
+        <img className="w-full h-full object-cover" data-alt="A high-altitude, wide-angle cinematic shot of swirling white and light blue cumulus cloud formations against a deep azure sky." src="/photos/meteorology.jpg" />
       </div>
       <div className="relative z-20 max-w-container-max mx-auto px-margin-desktop w-full">
         <div className="max-w-2xl py-16">

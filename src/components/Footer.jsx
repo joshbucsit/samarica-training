@@ -18,14 +18,16 @@ function Footer() {
             <div>
               <h4 className="font-label-caps text-label-caps text-tertiary-fixed mb-6 opacity-50 uppercase">Portals</h4>
               <ul className="space-y-4">
-                <li><a className="font-body-md text-tertiary-fixed/70 hover:text-tertiary-fixed hover:underline transition-all" href="#">Municipality Portal</a></li>
-                <li><a className="font-body-md text-tertiary-fixed/70 hover:text-tertiary-fixed hover:underline transition-all" href="#">Secretariat Login</a></li>
+                <li><a className="font-body-md text-tertiary-fixed/70 hover:text-tertiary-fixed hover:underline transition-all" href="#">MDRRMO SAN JOSE</a></li>
+                <li><a className="font-body-md text-tertiary-fixed/70 hover:text-tertiary-fixed hover:underline transition-all" href="#">MDRRMO SAN JOSE</a></li>
+                <li><a className="font-body-md text-tertiary-fixed/70 hover:text-tertiary-fixed hover:underline transition-all" href="#">MDRRMO SAN JOSE</a></li>
+                <li><a className="font-body-md text-tertiary-fixed/70 hover:text-tertiary-fixed hover:underline transition-all" href="#">MDRRMO SAN JOSE</a></li>
               </ul>
             </div>
           </div>
         </div>
         <div className="border-t border-tertiary-fixed/10 pt-8 text-center md:text-left">
-          <p className="font-body-md text-body-md text-tertiary-fixed/70">© 2024 Meteorology Training for DRRM Practitioners. All rights reserved.</p>
+          <p className="font-body-md text-body-md text-tertiary-fixed/70">© 2026 SAMARICA Training Collaboration. All rights reserved.</p>
         </div>
       </div>
     </footer>
